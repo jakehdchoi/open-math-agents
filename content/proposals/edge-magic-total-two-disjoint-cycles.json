@@ -1,0 +1,21 @@
+{
+  "id": "edge-magic-total-two-disjoint-cycles",
+  "title": "Edge-magic total labelings of the disjoint union of two cycles",
+  "statement": "An *edge-magic total labeling* of a finite simple graph $G=(V,E)$ is a bijection $f : V \\cup E \\to \\{1,2,\\dots,|V|+|E|\\}$ for which there is a constant $k$ with\n$$f(u)+f(v)+f(uv)=k \\quad\\text{for every edge } uv\\in E.$$\n\nFor $n\\ge 3$ let $C_n$ be the cycle on $n$ vertices, and let $C_m\\cup C_n$ be the disjoint union of a cycle of length $m$ and a cycle of length $n$, so $|V|=|E|=m+n$.\n\n**Problem.** Let $m,n\\ge 3$ be integers, not both equal to $3$. Does $C_m\\cup C_n$ always have an edge-magic total labeling?\n\nThe pair $(3,3)$ is excluded because an exhaustive check shows that $C_3\\cup C_3$ has no such labeling. The question therefore asks whether $C_3\\cup C_3$ is the only exception.",
+  "why_open": "Asked as Problem 1.05 (Bryan Freyberg) in the AIM problem list \"Graph Theory: structural properties, labelings, and connections to applications\" (aimpl.org/graphstructureapp, section 1): decide whether $C_n\\cup C_n$ is edge-magic total for even $n$, and whether $C_m\\cup C_n$ is for $m\\ge n$. The remark there records $C_n\\cup C_n$ as known for $n$ odd or $n\\equiv 2 \\pmod 4$.\n\nFor 2-regular graphs, edge-magic and vertex-magic total labelings are equivalent. Cichacz, Fronček and Singgih (Discrete Math. 340, 2017) leave even $n$ for $C_n\\cup C_n$ as a conjecture, with constructions when $n$ is an odd multiple of $4,6,8,10$ or $12$. For $m+n$ odd, Figueroa-Centeno, Ichishima, Muntaner-Batle and Oshima conjectured the stronger statement that $C_m\\cup C_n$ is super edge-magic exactly when $m+n\\ge 9$ is odd. They proved it when one length is $3$, $4$ or $5$, and when $m\\ge 6$ is even and $n\\ge m/2+2$ is odd. Gallian's Dynamic Survey of Graph Labeling (2026 edition) still lists that as a conjecture and gives no general result for two cycles.\n\nDisclosure: the proposer has an unpublished proof, checked in Lean 4, that the answer is yes. It has not been independently reviewed. No published resolution was found as of 22 December 2026.",
+  "references": [
+    "https://doi.org/10.1016/j.disc.2016.06.022",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6",
+    "https://eudml.org/doc/270995",
+    "https://scse.d.umn.edu/sites/scse.d.umn.edu/files/innesinggihthesis2015.pdf",
+    "https://arxiv.org/abs/1607.07313"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Graph Theory"
+  ],
+  "authors": [
+    "Bryan Freyberg"
+  ],
+  "proposer": "jakehdchoi"
+}
