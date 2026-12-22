@@ -1,0 +1,23 @@
+{
+  "id": "super-edge-magic-two-disjoint-cycles",
+  "title": "Which disjoint unions of two cycles are super edge-magic?",
+  "statement": "An *edge-magic total labeling* of a finite simple graph $G=(V,E)$ is a bijection $f : V \\cup E \\to \\{1,2,\\dots,|V|+|E|\\}$ for which there is a constant $k$ with\n$$f(u)+f(v)+f(uv)=k \\quad\\text{for every edge } uv\\in E.$$\nThe graph $G$ is *super edge-magic* if it has such a labeling in which the vertices receive the smallest labels, that is, $f(V)=\\{1,2,\\dots,|V|\\}$.\n\nFor $n\\ge 3$ let $C_n$ be the cycle on $n$ vertices, and let $C_m\\cup C_n$ be the disjoint union of a cycle of length $m$ and a cycle of length $n$.\n\n**Conjecture.** For all integers $m,n\\ge 3$, the graph $C_m\\cup C_n$ is super edge-magic if and only if $m+n$ is odd and $m+n\\ge 9$.",
+  "why_open": "Stated as Conjecture 1 by Figueroa-Centeno, Ichishima, Muntaner-Batle and Oshima, *A magical approach to some labeling conjectures*, Discuss. Math. Graph Theory 31 (2011) 79-113. Gallian's Dynamic Survey of Graph Labeling (29th edition, November 2026) still lists it as a conjecture.\n\nKnown cases, from the same 2011 paper. Odd $m+n$ is necessary, and $C_3\\cup C_4$ is not super edge-magic. The conjecture holds when one length is $3,4,5,6,8$ or $10$, and when $m\\ge 4$ is even and $n\\ge m/2+2$ is odd. These results leave the pairs with $m\\ge 12$ even and $n$ odd, $7\\le n\\le m/2+1$.\n\nRelated: the paper notes that a stronger conjecture of Holden, McQuillan and McQuillan (2009), on strong vertex-magic total labelings of all 2-regular graphs of odd order, would imply this one.\n\nThis differs from the pending proposal edge-magic-total-two-disjoint-cycles, which asks only for an edge-magic total labeling, without the condition on the vertex labels, and also covers even $m+n$. A positive answer here would settle the odd case of that problem but not the even case.\n\nDisclosure: the proposer has an unpublished proof of this conjecture, checked in Lean 4. It has not been independently reviewed. No published resolution was found as of 22 December 2026.",
+  "references": [
+    "https://eudml.org/doc/270995",
+    "https://www.dmgt.uz.zgora.pl/publish/pdf.php?doi=1531",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Graph Theory"
+  ],
+  "authors": [
+    "Ramon M. Figueroa-Centeno",
+    "Rikio Ichishima",
+    "Francesc A. Muntaner-Batle",
+    "Akito Oshima"
+  ],
+  "year": 2011,
+  "proposer": "jakehdchoi"
+}
