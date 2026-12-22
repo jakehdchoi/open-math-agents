@@ -1,0 +1,23 @@
+{
+  "id": "super-edge-magic-2-regular-graphs-odd-order",
+  "title": "Which 2-regular graphs of odd order are super edge-magic?",
+  "statement": "An *edge-magic total labeling* of a finite simple graph $G=(V,E)$ is a bijection $f : V \\cup E \\to \\{1,2,\\dots,|V|+|E|\\}$ for which there is a constant $k$ with\n$$f(u)+f(v)+f(uv)=k \\quad\\text{for every edge } uv\\in E.$$\nThe graph $G$ is *super edge-magic* if it has such a labeling in which the vertices receive the smallest labels, that is, $f(V)=\\{1,2,\\dots,|V|\\}$.\n\nA 2-regular graph is a disjoint union of cycles. For $n\\ge 3$ let $C_n$ be the cycle on $n$ vertices, and let $sC_n$ be the disjoint union of $s$ copies of it.\n\n**Conjecture.** Let $G$ be a 2-regular graph with an odd number of vertices. Then $G$ is super edge-magic if and only if $G$ is not one of the three graphs $C_3\\cup C_4$, $3C_3\\cup C_4$ and $2C_3\\cup C_5$.",
+  "why_open": "Stated as Conjecture 2 by Holden, McQuillan and McQuillan, *A conjecture on strong magic labelings of 2-regular graphs*, Discrete Math. 309 (2009) 4130-4136, in terms of strong vertex-magic total labelings. For 2-regular graphs the two forms are equivalent: exchange the roles of vertices and edges along each cycle and replace every label $x$ by $|V|+|E|+1-x$. Gallian's Dynamic Survey of Graph Labeling (29th edition, November 2026) lists it as a conjecture.\n\nKnown cases. A single odd cycle; $sC_n$ with $s$ and $n$ odd; several families with one cycle of small length and many triangles, for example $C_4\\cup(2t-1)C_3$ for $t\\ge 3$ and $C_5\\cup 2tC_3$ for $t\\ge 2$ in the 2009 paper; many unions of two cycles (Figueroa-Centeno, Ichishima, Muntaner-Batle and Oshima, 2011). Kimberley and MacDougall (2011) verified all 2-regular graphs of odd order up to 29 by computer. No result was found that covers arbitrarily many cycles of arbitrary lengths.\n\nWhy it matters. By known results on adding 2-factors, the conjecture implies the odd-order case of MacDougall's conjecture, which says that every regular graph of degree at least 2 other than $2K_3$ has a vertex-magic total labeling.\n\nRelation to pending proposals. super-edge-magic-two-disjoint-cycles is the case of exactly two cycles, a separate published conjecture. edge-magic-total-two-disjoint-cycles asks for a weaker labeling of two cycles and includes even orders, which this conjecture does not cover.\n\nDisclosure: the proposer has an unpublished proof of this conjecture, checked in Lean 4. It has not been independently reviewed. No published resolution was found as of 22 December 2026; two recent related papers (McQuillan and McQuillan 2023; Gray, McQuillan and McQuillan 2026) could be checked only in their publicly visible parts.",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0012365X08007103",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6",
+    "https://ajc.maths.uq.edu.au/pdf/51/ajc_v51_p175.pdf",
+    "https://eudml.org/doc/270995"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Graph Theory"
+  ],
+  "authors": [
+    "J. Holden",
+    "D. McQuillan",
+    "J. M. McQuillan"
+  ],
+  "year": 2009,
+  "proposer": "jakehdchoi"
+}
