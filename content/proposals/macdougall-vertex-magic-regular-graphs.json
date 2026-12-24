@@ -1,0 +1,23 @@
+{
+  "id": "macdougall-vertex-magic-regular-graphs",
+  "title": "MacDougall's conjecture: is every regular graph of degree at least 2 except 2K_3 vertex-magic?",
+  "statement": "Let $G=(V,E)$ be a finite simple graph. A *vertex-magic total labeling* of $G$ is a bijection $f : V\\cup E \\to \\{1,2,\\dots,|V|+|E|\\}$ for which there is a constant $k$ with\n$$f(v)+\\sum_{w\\,:\\,vw\\in E} f(vw)=k \\quad\\text{for every vertex } v\\in V.$$\nThe graph $G$ is *vertex-magic* if it has such a labeling. Let $2K_3$ be the disjoint union of two triangles. Graphs are not assumed to be connected.\n\n**Conjecture (MacDougall).** Let $d\\ge 2$ and let $G$ be a finite $d$-regular simple graph that is not isomorphic to $2K_3$. Then $G$ is vertex-magic.\n\nThe graph $2K_3$ itself is not vertex-magic, so the conjecture says that it is the only exception. Degree 1 is excluded because no 1-regular graph is vertex-magic: the two ends of an edge would need equal labels.",
+  "why_open": "Posed by J. A. MacDougall in lectures in 2001 and 2002 and printed as Conjecture 1 in Kimberley and MacDougall, *All regular graphs of small odd order are vertex-magic*, Australas. J. Combin. 51 (2011) 175-199. Calzadillas and McQuillan (Australas. J. Combin. 90 (2024) 378-392) describe it as open, and Gallian's Dynamic Survey of Graph Labeling (29th edition, November 2026) lists it as a conjecture.\n\nKnown cases. Every regular graph of odd order with a Hamilton cycle (Gray, 2007). Every regular graph of degree at least 2 and odd order up to 29, by computer (Kimberley and MacDougall, 2011). Several families of cubic and other odd-degree graphs (Gray and MacDougall, 2009; Wang, 2025). Every Hamiltonian graph of even degree and order at least 6 (Gray, McQuillan and McQuillan, *Every even-regular Hamiltonian graph is vertex-magic*, Discrete Math. 349 (2026) 115028).\n\nA point to check. The abstract of the 2026 paper also mentions all $4t$-regular graphs of even order, without the word Hamiltonian, while its introduction and Theorem 16 include that condition. The proposer could read only the abstract, the introduction and the statement of Theorem 16. So the case of degree divisible by 4 and even order may already be known in full. The remaining cases, including all non-Hamiltonian graphs of degree 2, 6, 10, ... and all graphs of odd degree in general, were not found in the literature.\n\nRelation to a pending proposal. super-edge-magic-2-regular-graphs-odd-order (a 2009 conjecture of Holden, McQuillan and McQuillan) implies the odd-order case of this conjecture. It does not cover even order, and it asks for a stronger labeling, so neither statement contains the other.\n\nDisclosure: the proposer has an unpublished proof of this conjecture, checked in Lean 4 and deposited on Zenodo with restricted files (doi.org/10.5281/zenodo.25593802). It has not been independently reviewed. No published resolution was found as of 24 December 2026.",
+  "references": [
+    "https://ajc.maths.uq.edu.au/pdf/51/ajc_v51_p175.pdf",
+    "https://ajc.maths.uq.edu.au/pdf/90/ajc_v90_p378.pdf",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS6",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0012365X2600052X",
+    "https://www.sciencedirect.com/science/article/pii/S0012365X09002647",
+    "https://www.mdpi.com/2227-7390/13/24/3969"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Graph Theory"
+  ],
+  "authors": [
+    "J. A. MacDougall"
+  ],
+  "year": 2002,
+  "proposer": "jakehdchoi"
+}
